@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://127.0.0.1:8000/api";
+const API_BASE_URL = "https://bizdashboard.onrender.com/api";
 
 async function apiRequest(path, options = {}) {
     const headers = new Headers(options.headers || {});
@@ -20,14 +20,21 @@ async function apiRequest(path, options = {}) {
     } catch (error) {
         if (error instanceof TypeError) {
             throw new Error(
-                "Cannot reach the BizDashboard API at 127.0.0.1:8000. " +
-                "Start it from Backend with: python -m uvicorn main:app --reload"
+                "Cannot reach the BizDashboard API at " +
+                "https://bizdashboard.onrender.com."
             );
         }
         throw error;
     }
     const responseText = await response.text();
-    const result = responseText ? JSON.parse(responseText) : {};
+    let result = {};
+    if (responseText) {
+        try {
+            result = JSON.parse(responseText);
+        } catch {
+            result = { message: responseText };
+        }
+    }
 
     if (!response.ok) {
         const detail = result.detail || result.message || `Request failed (${response.status})`;
