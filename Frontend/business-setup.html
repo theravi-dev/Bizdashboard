@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Business Setup - BizDashboard</title>
+
+    <link rel="stylesheet" href="business-setup.css">
+</head>
+
+<body>
+
+    <div class="setup-container">
+
+        <!-- HEADER -->
+        <div class="setup-header">
+            <div class="logo">
+                📊
+                <span>BizDashboard</span>
+            </div>
+
+            <div class="setup-step">
+                Step 1 of 1
+            </div>
+        </div>
+
+
+        <!-- MAIN CARD -->
+        <div class="setup-card">
+
+            <div class="setup-title">
+                <span class="setup-icon">🏢</span>
+
+                <div>
+                    <p class="small-text">BUSINESS SETUP</p>
+
+                    <h1>Tell us about your business</h1>
+
+                    <p>
+                        Add your business information to personalize
+                        your BizDashboard experience.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- BUSINESS INFORMATION -->
+            <div class="form-section">
+
+                <h2>Business Information</h2>
+
+                <div class="form-grid">
+
+                    <!-- Business Name -->
+                    <div class="form-group">
+                        <label for="business-name">
+                            Business Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-name"
+                            placeholder="Enter your business name"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Business Type -->
+                    <div class="form-group">
+                        <label for="business-type">
+                            Business Type <span>*</span>
+                        </label>
+
+                        <select id="business-type">
+                            <option value="">Select business type</option>
+                            <option value="Retail">Retail</option>
+                            <option value="Wholesale">Wholesale</option>
+                            <option value="E-commerce">E-commerce</option>
+                            <option value="Restaurant">Restaurant</option>
+                            <option value="Service">Service</option>
+                            <option value="Manufacturing">Manufacturing</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+
+                    <!-- Owner Name -->
+                    <div class="form-group">
+                        <label for="owner-name">
+                            Owner Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="owner-name"
+                            placeholder="Enter owner name"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label for="business-phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="business-phone"
+                            placeholder="Enter phone number"
+                        >
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="business-email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="business-email"
+                            placeholder="business@example.com"
+                        >
+                    </div>
+
+
+                    <!-- Currency -->
+                    <div class="form-group">
+                        <label for="business-currency">
+                            Currency
+                        </label>
+
+                        <select id="business-currency">
+
+                            <option value="INR">
+                                ₹ INR — Indian Rupee
+                            </option>
+
+                            <option value="USD">
+                                $ USD — US Dollar
+                            </option>
+
+                            <option value="EUR">
+                                € EUR — Euro
+                            </option>
+
+                            <option value="GBP">
+                                £ GBP — British Pound
+                            </option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ADDRESS -->
+            <div class="form-section">
+
+                <h2>Business Address</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+
+                        <label for="business-address">
+                            Address
+                        </label>
+
+                        <textarea
+                            id="business-address"
+                            rows="3"
+                            placeholder="Enter your business address"
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-city">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-city"
+                            placeholder="Enter city"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-state">
+                            State
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-state"
+                            placeholder="Enter state"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="business-pincode">
+                            PIN Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="business-pincode"
+                            placeholder="Enter PIN code"
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FINANCIAL INFORMATION -->
+            <div class="form-section">
+
+                <h2>Financial Settings</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="financial-year">
+                            Financial Year
+                        </label>
+
+                        <select id="financial-year">
+
+                            <option value="2026-27">
+                                2026 - 2027
+                            </option>
+
+                            <option value="2025-26">
+                                2025 - 2026
+                            </option>
+
+                            <option value="2027-28">
+                                2027 - 2028
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIONS -->
+            <div class="setup-actions">
+
+                <button
+                    type="button"
+                    class="back-btn"
+                    onclick="goBack()"
+                >
+                    ← Back
+                </button>
+
+                <button
+                    type="button"
+                    class="save-btn"
+                    id="save-business-btn"
+                >
+                    Save Business →
+                </button>
+
+            </div>
+
+            <p
+                class="setup-message"
+                id="setup-message"
+            ></p>
+
+        </div>
+
+    </div>
+
+
+    <script src="api.js"></script>
+    <script src="business-setup.js"></script>
+
+</body>
+</html>

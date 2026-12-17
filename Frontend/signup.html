@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account - BizDashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="signup-page">
+
+        <div class="signup-container">
+
+            <div class="signup-logo">
+                BizDashboard
+            </div>
+
+            <h1>Create Account</h1>
+
+            <p class="signup-subtitle">
+                Create your account and start analyzing your business data.
+            </p>
+
+
+            <form class="signup-form" id="signup-form">
+
+                <label>Full Name</label>
+
+                <input type="text" id="signup-name" placeholder="Enter your full name" required>
+
+
+                <label>Email Address</label>
+
+                <input type="email" id="signup-email" placeholder="Enter your email" required>
+
+
+                <label>Password</label>
+
+                <input type="password" id="signup-password" minlength="8" placeholder="Create a password (at least 8 characters)" required>
+
+
+                <label>Confirm Password</label>
+
+                <input type="password" id="confirm-password" minlength="8" placeholder="Confirm your password" required>
+
+
+                <button type="submit" class="signup-submit-btn">
+                    Create Account
+                </button>
+
+            </form>
+            <p id="auth-message" aria-live="polite"></p>
+
+
+            <p class="login-text">
+
+                Already have an account?
+
+                <a href="login.html">Login</a>
+
+            </p>
+
+
+            <a href="index.html" class="back-home">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </div>
+
+    <script src="api.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>

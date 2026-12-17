@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics - BizDashboard</title>
+
+    <link rel="stylesheet" href="analytics.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+            <div class="dashboard-logo">
+                <span>📊</span>
+                BizDashboard
+            </div>
+
+
+            <div class="sidebar-menu">
+
+                <a href="dashboard.html">
+                    📊 Dashboard
+                </a>
+
+                <a href="upload.html">
+                    📁 Data Upload
+                </a>
+
+                <a href="analytics.html" class="active">
+                    📈 Analytics
+                </a>
+
+                <a href="insights.html">
+                    💡 AI Insights
+                </a>
+
+            </div>
+
+
+            <div class="sidebar-bottom">
+
+                <a href="settings.html">
+                    ⚙️ Settings
+                </a>
+
+                <a href="index.html">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <main class="analytics-main">
+
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <p class="small-text">
+                        BUSINESS ANALYTICS
+                    </p>
+
+                    <h1>
+                        Business Performance Analytics 📈
+                    </h1>
+
+                    <p>
+                        Track your business performance and discover valuable insights.
+                    </p>
+
+                </div>
+
+
+                <div class="header-actions">
+
+                    <button id="theme-toggle" class="icon-btn">
+                        🌙
+                    </button>
+
+                    <button class="icon-btn notification-btn">
+                        🔔
+                    </button>
+
+
+                    <div class="user-profile">
+
+                        <div class="user-avatar">
+                            RK
+                        </div>
+
+                        <div class="user-info">
+
+                            <h4>Ravi</h4>
+
+                            <p>Business Owner</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- =========================
+                 FILTER SECTION
+            ========================== -->
+
+            <section class="analytics-actions">
+
+                <div>
+
+                    <p class="small-text">
+                        ANALYTICS OVERVIEW
+                    </p>
+
+                    <h2>
+                        Business Insights & Reports
+                    </h2>
+
+                </div>
+
+
+                <div class="action-buttons">
+
+                    <select id="date-filter">
+
+                        <option value="6">Last 6 Months</option>
+                        <option value="12">Last Year</option>
+                        <option value="3">Last 3 Months</option>
+
+                    </select>
+
+
+                    <button id="export-btn" class="export-btn">
+
+                        ⬇ Export Report
+
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 KPI CARDS
+            ========================== -->
+
+            <section class="analytics-kpi-grid">
+
+
+                <!-- Revenue -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon revenue-icon">
+                        💰
+                    </div>
+
+                    <div>
+
+                        <p>Total Revenue</p>
+
+                        <h2>₹2,45,000</h2>
+
+                        <span class="positive">
+                            ↑ 12.5% vs last month
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Orders -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon orders-icon">
+                        🛒
+                    </div>
+
+                    <div>
+
+                        <p>Total Orders</p>
+
+                        <h2>1,248</h2>
+
+                        <span class="positive">
+                            ↑ 8.2% vs last month
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Customers -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon customer-icon">
+                        👥
+                    </div>
+
+                    <div>
+
+                        <p>Total Customers</p>
+
+                        <h2>856</h2>
+
+                        <span class="positive">
+                            ↑ 5.4% vs last month
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Average Order -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon average-icon">
+                        📦
+                    </div>
+
+                    <div>
+
+                        <p>Average Order Value</p>
+
+                        <h2>₹1,960</h2>
+
+                        <span class="positive">
+                            ↑ 4.8% improvement
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Profit -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon profit-icon">
+                        📈
+                    </div>
+
+                    <div>
+
+                        <p>Profit Margin</p>
+
+                        <h2>24.8%</h2>
+
+                        <span class="positive">
+                            ↑ 3.1% this month
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Repeat Customers -->
+
+                <div class="kpi-card">
+
+                    <div class="kpi-icon repeat-icon">
+                        🔄
+                    </div>
+
+                    <div>
+
+                        <p>Repeat Customers</p>
+
+                        <h2>342</h2>
+
+                        <span class="positive">
+                            40% customer return rate
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- =========================
+                 REVENUE CHART
+            ========================== -->
+
+            <section class="revenue-section">
+
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="small-text">
+                            REVENUE ANALYSIS
+                        </p>
+
+                        <h2>
+                            Monthly Revenue Performance
+                        </h2>
+
+                        <p>
+                            Track your revenue growth over time.
+                        </p>
+
+                    </div>
+
+
+                    <div class="chart-summary">
+
+                        <span>Total Revenue</span>
+
+                        <h3>₹2,45,000</h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="revenue-chart">
+
+                    <div class="chart-bars">
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹28K
+                            </div>
+
+                            <div class="revenue-bar" style="height: 45%;"></div>
+
+                            <span>Jan</span>
+
+                        </div>
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹34K
+                            </div>
+
+                            <div class="revenue-bar" style="height: 58%;"></div>
+
+                            <span>Feb</span>
+
+                        </div>
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹31K
+                            </div>
+
+                            <div class="revenue-bar" style="height: 52%;"></div>
+
+                            <span>Mar</span>
+
+                        </div>
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹42K
+                            </div>
+
+                            <div class="revenue-bar" style="height: 70%;"></div>
+
+                            <span>Apr</span>
+
+                        </div>
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹39K
+                            </div>
+
+                            <div class="revenue-bar" style="height: 65%;"></div>
+
+                            <span>May</span>
+
+                        </div>
+
+
+                        <div class="chart-column">
+
+                            <div class="chart-value">
+                                ₹52K
+                            </div>
+
+                            <div class="revenue-bar highest-bar" style="height: 90%;"></div>
+
+                            <span>Jun</span>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 CUSTOMER ANALYTICS
+            ========================== -->
+
+            <section class="analytics-row">
+
+
+                <div class="customer-section">
+
+                    <div class="section-header-simple">
+
+                        <div>
+
+                            <p class="small-text">
+                                CUSTOMER ANALYTICS
+                            </p>
+
+                            <h2>
+                                Customer Insights
+                            </h2>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="customer-stats">
+
+
+                        <div class="customer-stat">
+
+                            <div class="stat-icon">
+                                🆕
+                            </div>
+
+                            <div>
+
+                                <p>New Customers</p>
+
+                                <h3>124</h3>
+
+                                <span>↑ 18% this month</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="customer-stat">
+
+                            <div class="stat-icon">
+                                🔄
+                            </div>
+
+                            <div>
+
+                                <p>Repeat Customers</p>
+
+                                <h3>342</h3>
+
+                                <span>40% return rate</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="customer-stat">
+
+                            <div class="stat-icon">
+                                ❤️
+                            </div>
+
+                            <div>
+
+                                <p>Retention Rate</p>
+
+                                <h3>82%</h3>
+
+                                <span>Excellent loyalty</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="customer-stat">
+
+                            <div class="stat-icon">
+                                💎
+                            </div>
+
+                            <div>
+
+                                <p>Customer Lifetime Value</p>
+
+                                <h3>₹5,450</h3>
+
+                                <span>Average per customer</span>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+
+                    <!-- Customer Progress -->
+
+                    <div class="loyalty-analysis">
+
+                        <h3>Customer Loyalty Analysis</h3>
+
+
+                        <div class="progress-item">
+
+                            <div class="progress-label">
+
+                                <span>First-Time Customers</span>
+
+                                <strong>60%</strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div class="progress first-time"></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="progress-item">
+
+                            <div class="progress-label">
+
+                                <span>Repeat Customers</span>
+
+                                <strong>40%</strong>
+
+                            </div>
+
+                            <div class="progress-bar">
+
+                                <div class="progress repeat"></div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- SALES CATEGORY -->
+
+                <div class="category-section">
+
+                    <p class="small-text">
+                        SALES CATEGORY
+                    </p>
+
+                    <h2>
+                        Sales by Category
+                    </h2>
+
+
+                    <div class="category-list">
+
+
+                        <div class="category-item">
+
+                            <div class="category-info">
+
+                                <span>Electronics</span>
+
+                                <strong>45%</strong>
+
+                            </div>
+
+                            <div class="category-progress">
+
+                                <div class="category-fill electronics"></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="category-item">
+
+                            <div class="category-info">
+
+                                <span>Clothing</span>
+
+                                <strong>30%</strong>
+
+                            </div>
+
+                            <div class="category-progress">
+
+                                <div class="category-fill clothing"></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="category-item">
+
+                            <div class="category-info">
+
+                                <span>Accessories</span>
+
+                                <strong>15%</strong>
+
+                            </div>
+
+                            <div class="category-progress">
+
+                                <div class="category-fill accessories"></div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="category-item">
+
+                            <div class="category-info">
+
+                                <span>Others</span>
+
+                                <strong>10%</strong>
+
+                            </div>
+
+                            <div class="category-progress">
+
+                                <div class="category-fill others"></div>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+            <!-- =========================
+     PAYMENT METHOD ANALYTICS
+========================= -->
+
+            <section class="payment-analytics-section">
+
+                <div class="section-header">
+
+                    <div>
+                        <p class="small-text">
+                            PAYMENT ANALYTICS
+                        </p>
+
+                        <h2>
+                            Sales by Payment Method
+                        </h2>
+
+                        <p>
+                            Understand how customers are paying for their orders.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div id="payment-method-list" class="payment-method-list">
+
+                    <p class="payment-empty">
+                        Payment data will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 TOP PRODUCTS
+            ========================== -->
+
+            <section class="products-section">
+
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="small-text">
+                            PRODUCT PERFORMANCE
+                        </p>
+
+                        <h2>
+                            Top Selling Products 🏆
+                        </h2>
+
+                        <p>
+                            Products generating the highest revenue.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="products-table-container">
+
+
+                    <table class="products-table">
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Rank</th>
+
+                                <th>Product</th>
+
+                                <th>Units Sold</th>
+
+                                <th>Revenue</th>
+
+                                <th>Growth</th>
+
+                                <th>Performance</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <tr>
+
+                                <td>🥇</td>
+
+                                <td class="product-name">
+                                    Laptop
+                                </td>
+
+                                <td>120</td>
+
+                                <td>₹90,000</td>
+
+                                <td class="positive">+15%</td>
+
+                                <td>
+
+                                    <span class="performance-badge best">
+                                        Best Seller
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>🥈</td>
+
+                                <td class="product-name">
+                                    Smartphone
+                                </td>
+
+                                <td>95</td>
+
+                                <td>₹75,000</td>
+
+                                <td class="positive">+12%</td>
+
+                                <td>
+
+                                    <span class="performance-badge good">
+                                        High Demand
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>🥉</td>
+
+                                <td class="product-name">
+                                    Headphones
+                                </td>
+
+                                <td>80</td>
+
+                                <td>₹40,000</td>
+
+                                <td class="positive">+8%</td>
+
+                                <td>
+
+                                    <span class="performance-badge good">
+                                        Growing
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>4</td>
+
+                                <td class="product-name">
+                                    Smartwatch
+                                </td>
+
+                                <td>65</td>
+
+                                <td>₹30,000</td>
+
+                                <td class="positive">+5%</td>
+
+                                <td>
+
+                                    <span class="performance-badge stable">
+                                        Stable
+                                    </span>
+
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 ORDER ANALYTICS
+            ========================== -->
+
+            <section class="order-section">
+
+
+                <p class="small-text">
+                    ORDER ANALYTICS
+                </p>
+
+                <h2>
+                    Order Performance
+                </h2>
+
+
+                <div class="order-grid">
+
+
+                    <div class="order-card completed">
+
+                        <span class="order-icon">
+                            ✅
+                        </span>
+
+                        <h3>1,102</h3>
+
+                        <p>Completed Orders</p>
+
+                    </div>
+
+
+                    <div class="order-card pending">
+
+                        <span class="order-icon">
+                            ⏳
+                        </span>
+
+                        <h3>86</h3>
+
+                        <p>Pending Orders</p>
+
+                    </div>
+
+
+                    <div class="order-card cancelled">
+
+                        <span class="order-icon">
+                            ❌
+                        </span>
+
+                        <h3>60</h3>
+
+                        <p>Cancelled Orders</p>
+
+                    </div>
+
+
+                    <div class="order-card average-order">
+
+                        <span class="order-icon">
+                            🛍️
+                        </span>
+
+                        <h3>₹1,960</h3>
+
+                        <p>Average Order Value</p>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 BUSINESS INSIGHTS
+            ========================== -->
+
+            <section class="ai-insights-section">
+
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="small-text">
+                            AI BUSINESS INSIGHTS
+                        </p>
+
+                        <h2>
+                            Smart Recommendations 💡
+                        </h2>
+
+                        <p>
+                            AI-powered insights based on your business performance.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="ai-insights-grid">
+
+
+                    <div class="ai-card success">
+
+                        <div class="ai-icon">
+                            📈
+                        </div>
+
+                        <div>
+
+                            <h3>Revenue is Growing</h3>
+
+                            <p>
+                                Your revenue increased by 12.5% compared
+                                to last month.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-card warning">
+
+                        <div class="ai-icon">
+                            🔄
+                        </div>
+
+                        <div>
+
+                            <h3>Improve Repeat Customers</h3>
+
+                            <p>
+                                40% of customers return. Consider loyalty
+                                offers to increase retention.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-card success">
+
+                        <div class="ai-icon">
+                            🏆
+                        </div>
+
+                        <div>
+
+                            <h3>Laptop is Your Best Seller</h3>
+
+                            <p>
+                                Laptop generated the highest revenue
+                                with ₹90,000 in sales.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="ai-card info">
+
+                        <div class="ai-icon">
+                            📅
+                        </div>
+
+                        <div>
+
+                            <h3>Weekend Sales Opportunity</h3>
+
+                            <p>
+                                Weekend sales are higher. Consider running
+                                promotions during weekends.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="api.js"></script>
+    <script src="analytics.js"></script>
+
+</body>
+
+</html>

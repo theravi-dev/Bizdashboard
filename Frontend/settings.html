@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Settings - BizDashboard</title>
+
+    <link rel="stylesheet" href="settings.css">
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="dashboard-logo">
+                <span>📊</span>
+                BizDashboard
+            </div>
+
+
+            <div class="sidebar-menu">
+
+                <a href="dashboard.html">
+                    📊 Dashboard
+                </a>
+
+                <a href="upload.html">
+                    📁 Data Upload
+                </a>
+
+                <a href="analytics.html">
+                    📈 Analytics
+                </a>
+
+                <a href="insights.html">
+                    💡 AI Insights
+                </a>
+
+            </div>
+
+
+            <div class="sidebar-bottom">
+
+                <a href="settings.html" class="active">
+                    ⚙️ Settings
+                </a>
+
+                <a href="index.html">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="settings-main">
+
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <p class="small-text">
+                        ACCOUNT SETTINGS
+                    </p>
+
+                    <h1>
+                        Settings ⚙️
+                    </h1>
+
+                    <p>
+                        Manage your account and business preferences.
+                    </p>
+
+                </div>
+
+
+                <div class="header-actions">
+
+                    <button id="theme-toggle" class="icon-btn">
+                        🌙
+                    </button>
+
+                    <button class="icon-btn notification-btn">
+                        🔔
+                    </button>
+
+
+                    <div class="user-profile">
+
+                        <div class="user-avatar">
+                            RK
+                        </div>
+
+                        <div class="user-info">
+                            <h4>Ravi</h4>
+                            <p>Business Owner</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PROFILE SETTINGS -->
+
+            <section class="settings-section">
+
+                <div class="section-title">
+
+                    <div>
+                        <p class="small-text">PROFILE</p>
+                        <h2>Personal Information</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="profile-content">
+
+                    <div class="profile-avatar-large">
+                        RK
+                    </div>
+
+
+                    <div class="profile-form">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label>Full Name</label>
+
+                                <input type="text" id="full-name" value="Ravi">
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>Email Address</label>
+
+                                <input type="email" id="email" value="ravi@email.com">
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Role</label>
+
+                            <input type="text" value="Business Owner" disabled>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- BUSINESS SETTINGS -->
+
+            <section class="settings-section">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <p class="small-text">BUSINESS</p>
+
+                        <h2>Business Information</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label>Business Name</label>
+
+                        <input type="text" id="business-name" value="My Business">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Business Category</label>
+
+                        <select id="business-category">
+
+                            <option>Retail</option>
+                            <option>Technology</option>
+                            <option>Food & Restaurant</option>
+                            <option>Clothing</option>
+                            <option>Services</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Currency</label>
+
+                        <select id="currency">
+
+                            <option value="INR">
+                                Indian Rupee (₹)
+                            </option>
+
+                            <option value="USD">
+                                US Dollar ($)
+                            </option>
+
+                            <option value="EUR">
+                                Euro (€)
+                            </option>
+
+                            <option value="GBP">
+                                British Pound (£)
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Country</label>
+
+                        <select id="country">
+
+                            <option>India</option>
+                            <option>United States</option>
+                            <option>United Kingdom</option>
+                            <option>Canada</option>
+                            <option>Australia</option>
+
+                        </select>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTIFICATION SETTINGS -->
+
+            <section class="settings-section">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <p class="small-text">NOTIFICATIONS</p>
+
+                        <h2>Notification Preferences</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="notification-settings">
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <h3>Email Notifications</h3>
+
+                            <p>
+                                Receive important business updates by email.
+                            </p>
+
+                        </div>
+
+
+                        <label class="switch">
+
+                            <input type="checkbox" id="email-notification" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <h3>Sales Alerts</h3>
+
+                            <p>
+                                Get notified when sales increase or decrease.
+                            </p>
+
+                        </div>
+
+
+                        <label class="switch">
+
+                            <input type="checkbox" id="sales-alert" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <div class="setting-option">
+
+                        <div>
+
+                            <h3>AI Insights</h3>
+
+                            <p>
+                                Receive notifications when new AI insights are available.
+                            </p>
+
+                        </div>
+
+
+                        <label class="switch">
+
+                            <input type="checkbox" id="ai-notification" checked>
+
+                            <span class="slider"></span>
+
+                        </label>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- APPEARANCE -->
+
+            <section class="settings-section">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <p class="small-text">APPEARANCE</p>
+
+                        <h2>Customize Dashboard</h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="theme-options">
+
+
+                    <div class="theme-card active-theme" data-theme="light">
+
+                        <div class="theme-preview light-preview">
+
+                            <div></div>
+                            <div></div>
+                            <div></div>
+
+                        </div>
+
+                        <h3>Light Mode</h3>
+
+                    </div>
+
+
+
+                    <div class="theme-card" data-theme="dark">
+
+                        <div class="theme-preview dark-preview">
+
+                            <div></div>
+                            <div></div>
+                            <div></div>
+
+                        </div>
+
+                        <h3>Dark Mode</h3>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- COLOR THEME -->
+
+            <section class="settings-section">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <p class="small-text">COLOR THEME</p>
+
+                        <h2>Choose Accent Color</h2>
+
+                        <p class="section-description">
+                            Select your preferred dashboard accent color.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="color-options">
+
+                    <div class="color-card active-color" data-color="blue">
+
+                        <div class="color-circle blue-color"></div>
+
+                        <h3>Blue</h3>
+
+                    </div>
+
+
+                    <div class="color-card" data-color="purple">
+
+                        <div class="color-circle purple-color"></div>
+
+                        <h3>Purple</h3>
+
+                    </div>
+
+
+                    <div class="color-card" data-color="green">
+
+                        <div class="color-circle green-color"></div>
+
+                        <h3>Green</h3>
+
+                    </div>
+
+
+                    <div class="color-card" data-color="red">
+
+                        <div class="color-circle red-color"></div>
+
+                        <h3>Red</h3>
+
+                    </div>
+
+
+                    <div class="color-card" data-color="orange">
+
+                        <div class="color-circle orange-color"></div>
+
+                        <h3>Orange</h3>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- SAVE BUTTON -->
+
+            <div class="save-settings">
+
+                <button id="save-settings-btn">
+
+                    💾 Save Changes
+
+                </button>
+                <p id="settings-message" aria-live="polite"></p>
+
+            </div>
+
+
+        </main>
+
+    </div>
+
+
+    <script src="api.js"></script>
+    <script src="settings.js"></script>
+
+</body>
+
+</html>

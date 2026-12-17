@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Upload - BizDashboard</title>
+
+    <link rel="stylesheet" href="upload.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <div class="dashboard-logo">
+                <span>📊</span>
+                BizDashboard
+            </div>
+
+
+            <div class="sidebar-menu">
+
+                <a href="dashboard.html">
+                    📊 Dashboard
+                </a>
+
+                <a href="upload.html" class="active">
+                    📁 Data Upload
+                </a>
+
+                <a href="analytics.html">
+                    📈 Analytics
+                </a>
+
+                <a href="insights.html">
+                    💡 AI Insights
+                </a>
+
+            </div>
+
+
+            <div class="sidebar-bottom">
+
+                <button id="settings-btn">
+                    ⚙️ Settings
+                </button>
+
+                <a href="index.html">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="dashboard-main">
+
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div class="welcome">
+
+                    <p class="small-text">
+                        DATA MANAGEMENT
+                    </p>
+
+                    <h1>
+                        Upload Your Business Data 📁
+                    </h1>
+
+                    <p>
+                        Upload your business files and start analyzing your data.
+                    </p>
+
+                </div>
+
+
+                <div class="header-actions">
+
+                    <button id="theme-toggle" class="icon-btn">
+                        🌙
+                    </button>
+
+                    <button class="icon-btn notification-btn">
+                        🔔
+                    </button>
+
+
+                    <div class="user-profile">
+
+                        <div class="user-avatar">
+                            RK
+                        </div>
+
+                        <div class="user-info">
+
+                            <h4>Ravi</h4>
+
+                            <p>
+                                Business Owner
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= UPLOAD SECTION ================= -->
+
+            <section class="upload-section">
+
+
+                <div class="section-heading">
+
+                    <p class="small-text">
+                        UPLOAD DATA
+                    </p>
+
+                    <h2>
+                        Upload Your File
+                    </h2>
+
+                    <p>
+                        Upload CSV or Excel files containing your business data.
+                    </p>
+
+                </div>
+
+
+                <!-- Upload Box -->
+
+                <div class="upload-box" id="upload-box">
+
+                    <div class="upload-icon">
+                        ☁️
+                    </div>
+
+                    <h3>
+                        Drag & Drop Your File Here
+                    </h3>
+
+                    <p>
+                        or click below to browse your computer
+                    </p>
+
+
+                    <label for="file-input" class="browse-btn">
+
+                        Choose File
+
+                    </label>
+
+
+                    <input type="file" id="file-input" accept=".csv,.xlsx,.xls" hidden>
+
+
+                    <div class="file-formats">
+
+                        Supported formats:
+                        <strong>CSV, XLSX, XLS</strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Selected File -->
+
+                <div class="selected-file" id="selected-file">
+
+                    <div class="file-info">
+
+                        <div class="file-icon">
+                            📄
+                        </div>
+
+
+                        <div>
+
+                            <h4 id="file-name">
+                                No file selected
+                            </h4>
+
+                            <p id="file-size">
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <button id="remove-file">
+
+                        ✕ Remove
+
+                    </button>
+
+                </div>
+
+
+            </section>
+
+
+            <!-- ================= DATA PREVIEW ================= -->
+
+            <section class="preview-section" id="preview-section">
+
+                <div class="preview-header">
+
+                    <div>
+
+                        <p class="small-text">
+                            DATA PREVIEW
+                        </p>
+
+                        <h2>
+                            Preview Your Data
+                        </h2>
+
+                        <p id="preview-info">
+                            Showing the first few rows from your uploaded file.
+                        </p>
+
+                    </div>
+
+
+                    <div class="preview-badge" id="row-count">
+
+                        0 Rows
+
+                    </div>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table id="preview-table">
+
+                        <thead id="preview-head">
+
+                        </thead>
+
+
+                        <tbody id="preview-body">
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+            </section>
+
+            <!-- =========================
+     AUTOMATIC COLUMN DETECTION
+========================= -->
+
+            <section class="column-detection-section" id="column-detection-section">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <p class="small-text">
+                            SMART DATA ANALYSIS
+                        </p>
+
+                        <h2>Detected Columns</h2>
+
+                        <p>
+                            BizDashboard automatically identified the columns in your uploaded data.
+                        </p>
+
+                    </div>
+
+                    <div class="detection-badge">
+                        Auto Detected
+                    </div>
+
+                </div>
+
+
+                <div class="column-detection-table">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Original Column</th>
+
+                                <th>Detected As</th>
+
+                                <th>Data Type</th>
+
+                                <th>Status</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="column-detection-body">
+
+                            <!-- JavaScript will add detected columns here -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <!-- ================= DATA VALIDATION ================= -->
+            <section class="validation-section" id="validation-section">
+
+                <div class="validation-header">
+                    <div>
+                        <p class="small-text">DATA QUALITY</p>
+                        <h2>Data Validation & Missing Data</h2>
+                        <p>Check your uploaded data for missing and invalid values before analysis.</p>
+                    </div>
+
+                    <div class="quality-badge" id="quality-badge">
+                        Waiting for data
+                    </div>
+                </div>
+
+                <div class="validation-summary">
+
+                    <div class="validation-card">
+                        <span class="validation-icon">📊</span>
+                        <div>
+                            <h3 id="validation-total">0</h3>
+                            <p>Total Data Rows</p>
+                        </div>
+                    </div>
+
+                    <div class="validation-card">
+                        <span class="validation-icon">⚠️</span>
+                        <div>
+                            <h3 id="validation-missing">0</h3>
+                            <p>Missing Cells</p>
+                        </div>
+                    </div>
+
+                    <div class="validation-card">
+                        <span class="validation-icon">❌</span>
+                        <div>
+                            <h3 id="validation-invalid">0</h3>
+                            <p>Invalid Values</p>
+                        </div>
+                    </div>
+
+                    <div class="validation-card">
+                        <span class="validation-icon">✅</span>
+                        <div>
+                            <h3 id="validation-valid">0%</h3>
+                            <p>Data Quality</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="validation-table-container">
+                    <table class="validation-table">
+                        <thead>
+                            <tr>
+                                <th>Column</th>
+                                <th>Detected As</th>
+                                <th>Missing</th>
+                                <th>Invalid</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="validation-body">
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="validation-note" id="validation-note">
+                    Upload a file to run data quality checks.
+                </div>
+
+            </section>
+
+            <!-- ================= DUPLICATE DETECTION ================= -->
+
+            <section class="duplicate-section" id="duplicate-section">
+
+                <div class="section-heading duplicate-heading">
+
+                    <div>
+                        <p class="small-text">
+                            DATA INTEGRITY
+                        </p>
+
+                        <h2>
+                            Duplicate Detection
+                        </h2>
+
+                        <p>
+                            BizDashboard checks your uploaded data for duplicate records
+                            and repeated identifiers.
+                        </p>
+                    </div>
+
+                    <div class="duplicate-badge" id="duplicate-status-badge">
+                        ✓ Checked
+                    </div>
+
+                </div>
+
+
+                <!-- DUPLICATE SUMMARY -->
+
+                <div class="duplicate-summary">
+
+                    <div class="duplicate-card">
+
+                        <div class="duplicate-icon">
+                            📊
+                        </div>
+
+                        <div>
+                            <h3 id="duplicate-total-rows">
+                                0
+                            </h3>
+
+                            <p>
+                                Total Data Rows
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="duplicate-card">
+
+                        <div class="duplicate-icon">
+                            🔄
+                        </div>
+
+                        <div>
+                            <h3 id="duplicate-exact-rows">
+                                0
+                            </h3>
+
+                            <p>
+                                Exact Duplicate Rows
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="duplicate-card">
+
+                        <div class="duplicate-icon">
+                            🆔
+                        </div>
+
+                        <div>
+                            <h3 id="duplicate-id-count">
+                                0
+                            </h3>
+
+                            <p>
+                                Duplicate Row IDs
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="duplicate-card">
+
+                        <div class="duplicate-icon">
+                            🛒
+                        </div>
+
+                        <div>
+                            <h3 id="duplicate-order-count">
+                                0
+                            </h3>
+
+                            <p>
+                                Repeated Orders
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- DUPLICATE DETAILS TABLE -->
+
+                <div class="duplicate-table-container">
+
+                    <table id="duplicate-table">
+
+                        <thead>
+
+                            <tr>
+                                <th>Check</th>
+                                <th>Column / Rule</th>
+                                <th>Count</th>
+                                <th>Status</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="duplicate-body">
+
+                            <!-- JavaScript will add duplicate checks -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- INFORMATION -->
+
+                <div class="duplicate-info">
+
+                    <span>
+                        💡
+                    </span>
+
+                    <p>
+                        Repeated Order IDs are not automatically considered errors.
+                        One order can contain multiple products or transaction lines.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- ================= DATA CLEANING ================= -->
+
+            <section class="cleaning-section" id="cleaning-section">
+
+                <div class="section-heading cleaning-heading">
+
+                    <div>
+
+                        <p class="small-text">
+                            DATA CLEANING
+                        </p>
+
+                        <h2>
+                            Data Cleaning
+                        </h2>
+
+                        <p>
+                            BizDashboard identifies and prepares your data for accurate analysis.
+                        </p>
+
+                    </div>
+
+                    <div class="cleaning-badge" id="cleaning-status-badge">
+                        Waiting for data
+                    </div>
+
+                </div>
+
+
+                <!-- CLEANING SUMMARY -->
+
+                <div class="cleaning-summary">
+
+                    <div class="cleaning-card">
+
+                        <div class="cleaning-icon">
+                            📊
+                        </div>
+
+                        <div>
+
+                            <h3 id="cleaning-total-rows">
+                                0
+                            </h3>
+
+                            <p>
+                                Total Data Rows
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="cleaning-card">
+
+                        <div class="cleaning-icon">
+                            ⚠️
+                        </div>
+
+                        <div>
+
+                            <h3 id="cleaning-missing">
+                                0
+                            </h3>
+
+                            <p>
+                                Missing Values
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="cleaning-card">
+
+                        <div class="cleaning-icon">
+                            🔢
+                        </div>
+
+                        <div>
+
+                            <h3 id="cleaning-invalid">
+                                0
+                            </h3>
+
+                            <p>
+                                Invalid Values
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="cleaning-card">
+
+                        <div class="cleaning-icon">
+                            🧹
+                        </div>
+
+                        <div>
+
+                            <h3 id="cleaning-spaces">
+                                0
+                            </h3>
+
+                            <p>
+                                Extra Spaces
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLEANING DETAILS -->
+
+                <div class="cleaning-table-container">
+
+                    <table class="cleaning-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>
+                                    Issue
+                                </th>
+
+                                <th>
+                                    Column / Rule
+                                </th>
+
+                                <th>
+                                    Count
+                                </th>
+
+                                <th>
+                                    Status
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="cleaning-body">
+
+                            <!-- JavaScript will add cleaning results -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- CLEANING ACTION -->
+
+                <div class="cleaning-action">
+
+                    <div>
+
+                        <h3>
+                            Ready to clean your data?
+                        </h3>
+
+                        <p>
+                            Review the detected issues before applying cleaning operations.
+                        </p>
+
+                    </div>
+
+                    <div class="cleaning-buttons">
+
+                        <button type="button" id="clean-data-btn" class="clean-data-btn">
+                            🧹 Clean Data
+                        </button>
+
+                        <a href="#" id="download-cleaned-btn" class="download-cleaned-btn" style="display: none;">
+                            ⬇ Download Cleaned CSV
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLEANING NOTE -->
+
+                <div class="cleaning-note" id="cleaning-note">
+                    Upload a file to check for data cleaning issues.
+                </div>
+
+            </section>
+
+            <!-- ================= UPLOAD HISTORY ================= -->
+
+            <section class="history-section">
+
+
+                <div class="section-heading">
+
+                    <p class="small-text">
+                        UPLOAD HISTORY
+                    </p>
+
+                    <h2>
+                        Recent Files
+                    </h2>
+
+                    <p>
+                        Previously uploaded business data files.
+                    </p>
+
+                </div>
+
+
+                <div class="files-grid">
+
+
+                    <!-- File 1 -->
+
+                    <div class="file-card">
+
+                        <div class="file-card-top">
+
+                            <div class="file-type csv">
+
+                                CSV
+
+                            </div>
+
+
+                            <button class="more-btn">
+
+                                ⋮
+
+                            </button>
+
+                        </div>
+
+
+                        <h3>
+                            sales_data.csv
+                        </h3>
+
+
+                        <p>
+                            Sales data for current month
+                        </p>
+
+
+                        <div class="file-details">
+
+                            <span>
+                                📅 Today
+                            </span>
+
+                            <span>
+                                2.4 MB
+                            </span>
+
+                        </div>
+
+
+                        <div class="file-status ready">
+
+                            ● Ready for Analysis
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- File 2 -->
+
+                    <div class="file-card">
+
+                        <div class="file-card-top">
+
+                            <div class="file-type excel">
+
+                                XLSX
+
+                            </div>
+
+
+                            <button class="more-btn">
+
+                                ⋮
+
+                            </button>
+
+                        </div>
+
+
+                        <h3>
+                            monthly_report.xlsx
+                        </h3>
+
+
+                        <p>
+                            Monthly business performance report
+                        </p>
+
+
+                        <div class="file-details">
+
+                            <span>
+                                📅 Yesterday
+                            </span>
+
+                            <span>
+                                4.1 MB
+                            </span>
+
+                        </div>
+
+
+                        <div class="file-status ready">
+
+                            ● Ready for Analysis
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- File 3 -->
+
+                    <div class="file-card">
+
+                        <div class="file-card-top">
+
+                            <div class="file-type csv">
+
+                                CSV
+
+                            </div>
+
+
+                            <button class="more-btn">
+
+                                ⋮
+
+                            </button>
+
+                        </div>
+
+
+                        <h3>
+                            customers.csv
+                        </h3>
+
+
+                        <p>
+                            Customer information and activity data
+                        </p>
+
+
+                        <div class="file-details">
+
+                            <span>
+                                📅 2 Days Ago
+                            </span>
+
+                            <span>
+                                1.8 MB
+                            </span>
+
+                        </div>
+
+
+                        <div class="file-status ready">
+
+                            ● Ready for Analysis
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= DATA TIPS ================= -->
+
+            <section class="data-tips">
+
+
+                <div class="tips-icon">
+
+                    💡
+
+                </div>
+
+
+                <div>
+
+                    <h3>
+                        Tips for Better Analysis
+                    </h3>
+
+                    <p>
+                        Make sure your data contains clear column names,
+                        proper dates, and numerical values for accurate
+                        business insights.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+
+
+    </div>
+
+
+    <!-- ================= SETTINGS MODAL ================= -->
+
+    <div class="settings-modal" id="settings-modal">
+
+
+        <div class="settings-box">
+
+
+            <div class="settings-header">
+
+                <h2>
+                    ⚙️ Settings
+                </h2>
+
+
+                <button id="close-settings">
+
+                    ✕
+
+                </button>
+
+            </div>
+
+
+            <!-- Appearance -->
+
+            <div class="setting-item">
+
+                <div>
+
+                    <h3>
+                        Appearance
+                    </h3>
+
+                    <p>
+                        Choose your preferred theme
+                    </p>
+
+                </div>
+
+
+                <button id="settings-theme-btn">
+
+                    🌙 Dark Mode
+
+                </button>
+
+            </div>
+
+
+            <!-- Notifications -->
+
+            <div class="setting-item">
+
+                <div>
+
+                    <h3>
+                        Notifications
+                    </h3>
+
+                    <p>
+                        Receive dashboard notifications
+                    </p>
+
+                </div>
+
+
+                <label class="switch">
+
+                    <input type="checkbox" checked>
+
+                    <span class="slider"></span>
+
+                </label>
+
+            </div>
+
+
+            <!-- Dashboard Color -->
+
+            <div class="setting-item color-setting">
+
+                <div>
+
+                    <h3>
+                        Dashboard Color
+                    </h3>
+
+                    <p>
+                        Choose an accent color
+                    </p>
+
+                </div>
+
+
+                <div class="color-options">
+
+                    <button class="color-btn blue active" data-color="blue">
+                    </button>
+
+
+                    <button class="color-btn purple" data-color="purple">
+                    </button>
+
+
+                    <button class="color-btn green" data-color="green">
+                    </button>
+
+
+                    <button class="color-btn orange" data-color="orange">
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+    <script src="api.js"></script>
+    <script src="upload.js"></script>
+
+
+</body>
+
+</html>

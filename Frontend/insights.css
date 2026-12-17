@@ -1,0 +1,892 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2937;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+
+    background-color: #172554;
+    color: white;
+
+    padding: 30px 18px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboard-logo {
+    font-size: 25px;
+    font-weight: bold;
+
+    padding: 0 12px;
+    margin-bottom: 50px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    color: #cbd5e1;
+
+    padding: 14px 15px;
+    border-radius: 10px;
+
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.sidebar-menu a:hover {
+    background-color: #24376d;
+    color: white;
+}
+
+.sidebar-menu .active {
+    background-color: #3b82f6;
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 15px 10px;
+}
+
+.sidebar-bottom a {
+    text-decoration: none;
+    color: #cbd5e1;
+}
+
+.sidebar-bottom a:hover {
+    color: white;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.insights-main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+
+    padding: 40px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+.small-text {
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    color: #3b82f6;
+
+    margin-bottom: 10px;
+}
+
+.welcome h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+    color: #64748b;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-btn {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+
+    background-color: white;
+
+    cursor: pointer;
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.icon-btn:hover {
+    background-color: #eff6ff;
+    transform: translateY(-2px);
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 48px;
+    height: 48px;
+
+    background-color: #3b82f6;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+}
+
+.user-info h4 {
+    margin-bottom: 4px;
+}
+
+.user-info p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+
+/* =========================
+   AI SUMMARY
+========================= */
+
+.ai-summary {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+
+    color: white;
+
+    padding: 35px;
+    border-radius: 20px;
+
+    margin-bottom: 30px;
+}
+
+.summary-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ai-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.ai-icon-large {
+    width: 65px;
+    height: 65px;
+
+    background-color: rgba(255, 255, 255, 0.2);
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+.ai-summary .small-text {
+    color: #bfdbfe;
+}
+
+.ai-title h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.ai-title p:last-child {
+    color: #dbeafe;
+    line-height: 1.6;
+}
+
+.analysis-info {
+    text-align: right;
+}
+
+.analysis-info span {
+    display: block;
+    color: #bfdbfe;
+    font-size: 13px;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+}
+
+.status-badge {
+    background-color: #dcfce7;
+    color: #15803d;
+
+    padding: 8px 15px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   BUSINESS HEALTH
+========================= */
+
+.health-section {
+    background-color: white;
+
+    padding: 30px;
+    border-radius: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    margin-bottom: 30px;
+}
+
+.health-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    gap: 40px;
+    align-items: center;
+}
+
+.health-score-card {
+    text-align: center;
+
+    padding: 30px;
+
+    background-color: #f8fafc;
+
+    border-radius: 18px;
+}
+
+.big-score {
+    width: 170px;
+    height: 170px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    border: 12px solid #3b82f6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-number {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.score-total {
+    color: #64748b;
+    font-size: 18px;
+}
+
+.health-score-card p {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.score-change {
+    color: #16a34a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* SCORE BREAKDOWN */
+
+.score-item {
+    margin-bottom: 24px;
+}
+
+.score-label {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 9px;
+}
+
+.score-progress {
+    height: 12px;
+
+    background-color: #e2e8f0;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 10px;
+}
+
+.sales {
+    width: 92%;
+    background-color: #3b82f6;
+}
+
+.customers {
+    width: 88%;
+    background-color: #8b5cf6;
+}
+
+.revenue {
+    width: 84%;
+    background-color: #10b981;
+}
+
+.inventory {
+    width: 72%;
+    background-color: #f59e0b;
+}
+
+
+/* =========================
+   PRIORITY INSIGHTS
+========================= */
+
+.priority-section {
+    margin-bottom: 30px;
+}
+
+.priority-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.priority-card {
+    background-color: white;
+
+    padding: 25px;
+    border-radius: 16px;
+
+    border: 1px solid #e2e8f0;
+
+    transition: 0.3s;
+}
+
+.priority-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.priority-top {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.priority-label {
+    font-size: 11px;
+    font-weight: bold;
+
+    padding: 7px 10px;
+    border-radius: 20px;
+}
+
+.priority-icon {
+    font-size: 25px;
+}
+
+.priority-card h3 {
+    margin-bottom: 12px;
+}
+
+.priority-card p {
+    color: #64748b;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+.insight-action {
+    border: none;
+    background: none;
+
+    color: #3b82f6;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.high {
+    border-top: 4px solid #ef4444;
+}
+
+.high .priority-label {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.opportunity {
+    border-top: 4px solid #10b981;
+}
+
+.opportunity .priority-label {
+    background-color: #d1fae5;
+    color: #047857;
+}
+
+.customer {
+    border-top: 4px solid #8b5cf6;
+}
+
+.customer .priority-label {
+    background-color: #ede9fe;
+    color: #6d28d9;
+}
+
+
+/* =========================
+   RECOMMENDATIONS
+========================= */
+
+.recommendations-section {
+    background-color: white;
+
+    padding: 30px;
+    border-radius: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    margin-bottom: 30px;
+}
+
+.refresh-btn {
+    padding: 11px 16px;
+
+    background-color: #eff6ff;
+    color: #2563eb;
+
+    border: none;
+    border-radius: 8px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.refresh-btn:hover {
+    background-color: #dbeafe;
+}
+
+.recommendation-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.recommendation-item {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+.recommendation-item:hover {
+    background-color: #f8fafc;
+}
+
+.recommendation-number {
+    width: 45px;
+    height: 45px;
+
+    background-color: #eff6ff;
+    color: #2563eb;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+}
+
+.recommendation-content {
+    flex: 1;
+}
+
+.recommendation-content h3 {
+    margin-bottom: 7px;
+}
+
+.recommendation-content p {
+    color: #64748b;
+
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.impact {
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.high-impact {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.medium-impact {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+
+/* =========================
+   PREDICTIONS
+========================= */
+
+.prediction-section {
+    margin-bottom: 30px;
+}
+
+.prediction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.prediction-card {
+    background-color: white;
+
+    padding: 28px;
+
+    border-radius: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    transition: 0.3s;
+}
+
+.prediction-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.07);
+}
+
+.prediction-icon {
+    font-size: 30px;
+
+    margin-bottom: 18px;
+}
+
+.prediction-card p {
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    color: #64748b;
+
+    margin-bottom: 10px;
+}
+
+.prediction-card h2 {
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+.prediction-card span {
+    color: #16a34a;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    background-color: #111827;
+    color: white;
+}
+
+.dark-mode .insights-main {
+    background-color: #111827;
+}
+
+.dark-mode .health-section,
+.dark-mode .priority-card,
+.dark-mode .recommendations-section,
+.dark-mode .prediction-card {
+    background-color: #1f2937;
+    border-color: #374151;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4 {
+    color: white;
+}
+
+.dark-mode p {
+    color: #cbd5e1;
+}
+
+.dark-mode .icon-btn {
+    background-color: #1f2937;
+    color: white;
+
+    border-color: #374151;
+}
+
+.dark-mode .health-score-card {
+    background-color: #111827;
+}
+
+.dark-mode .score-progress {
+    background-color: #374151;
+}
+
+.dark-mode .recommendation-item {
+    border-color: #374151;
+}
+
+.dark-mode .recommendation-item:hover {
+    background-color: #111827;
+}
+
+.dark-mode .recommendation-number {
+    background-color: #172554;
+}
+
+.dark-mode .ai-summary {
+    background: linear-gradient(135deg, #172554, #1d4ed8);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    .priority-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .prediction-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 220px;
+    }
+
+    .insights-main {
+        margin-left: 220px;
+
+        width: calc(100% - 220px);
+
+        padding: 25px;
+    }
+
+    .health-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .dashboard {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+
+        width: 100%;
+        height: auto;
+    }
+
+    .dashboard-logo {
+        margin-bottom: 25px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 30px;
+    }
+
+    .insights-main {
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 20px;
+    }
+
+    .top-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .header-actions {
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+    .summary-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 25px;
+    }
+
+    .analysis-info {
+        text-align: left;
+    }
+
+    .section-heading {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .recommendation-item {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .impact {
+        align-self: flex-start;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .welcome h1 {
+        font-size: 28px;
+    }
+
+    .ai-title {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .health-section,
+    .recommendations-section {
+        padding: 20px;
+    }
+
+    .user-info {
+        display: none;
+    }
+
+}

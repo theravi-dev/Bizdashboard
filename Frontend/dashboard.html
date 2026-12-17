@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - BizDashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+
+<body class="theme-blue">
+
+
+    <div class="dashboard">
+
+
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar">
+
+
+            <div class="dashboard-logo">
+
+                <span>📊</span>
+
+                BizDashboard
+
+            </div>
+
+
+            <div class="sidebar-menu">
+
+
+                <a href="#" class="active">
+
+                    📊 Dashboard
+
+                </a>
+
+
+                <a href="upload.html">
+                    📁 Data Upload
+                </a>
+
+
+                <a href="analytics.html">
+
+                    📈 Analytics
+
+                </a>
+
+
+                <a href="insights.html">
+                    💡 AI Insights
+                </a>
+
+            </div>
+
+
+            <div class="sidebar-bottom">
+
+
+                <a href="settings.html">
+                    ⚙️ Settings
+                </a>
+
+
+                <a href="index.html">
+
+                    ← Back to Home
+
+                </a>
+
+
+            </div>
+
+
+        </aside>
+
+
+
+        <!-- =========================
+             MAIN DASHBOARD
+        ========================== -->
+
+        <main class="dashboard-main">
+
+
+            <!-- TOP HEADER -->
+
+            <header class="top-header">
+
+
+                <div class="welcome">
+
+
+                    <p class="small-text">
+
+                        BUSINESS OVERVIEW
+
+                    </p>
+
+
+                    <h1>
+
+                        Good Evening, Ravi 👋
+
+                    </h1>
+
+
+                    <p class="welcome-text">
+
+                        Here's what's happening with your business today.
+
+                    </p>
+
+
+                </div>
+
+
+
+                <!-- HEADER ACTIONS -->
+
+                <div class="header-actions">
+
+
+                    <button id="theme-toggle" class="icon-btn">
+
+                        🌙
+
+                    </button>
+
+
+                    <button class="icon-btn notification-btn">
+
+                        🔔
+
+                    </button>
+
+
+                    <div class="user-profile">
+
+
+                        <div class="user-avatar">
+
+                            RK
+
+                        </div>
+
+
+                        <div>
+                            <h2 class="business-name">My Business</h2>
+                            <strong class="business-owner-name">Ravi</strong>
+                            <span>Business Owner</span>
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </header>
+
+
+
+            <!-- =========================
+                 STATISTICS
+            ========================== -->
+
+            <section class="stats-grid">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="card-icon">
+
+                        💰
+
+                    </div>
+
+
+                    <div>
+
+                        <p>Total Revenue</p>
+
+                        <h2 id="dashboard-revenue">₹0</h2>
+
+                        <span class="positive">
+
+                            ↑ 12.5% this month
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="card-icon">
+
+                        🛒
+
+                    </div>
+
+
+                    <div>
+
+                        <p>Total Orders</p>
+
+                        <h2 id="dashboard-orders">0</h2>
+
+                        <span class="positive">
+
+                            ↑ 8.2% this month
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="card-icon">
+
+                        👥
+
+                    </div>
+
+
+                    <div>
+
+                        <p>Total Customers</p>
+
+                        <h2 id="dashboard-customers">0</h2>
+
+                        <span class="positive">
+
+                            ↑ 5.4% this month
+
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <div class="card-icon">
+                        💵
+                    </div>
+
+                    <div>
+
+                        <p>Total Profit</p>
+
+                        <h2 id="dashboard-profit">
+                            ₹0
+                        </h2>
+
+                        <span class="positive">
+                            Calculated from uploaded data
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+            </section>
+
+
+
+            <!-- =========================
+                 BUSINESS HEALTH
+            ========================== -->
+
+            <section class="business-health">
+
+
+                <div class="health-left">
+
+
+                    <p class="small-text">
+
+                        BUSINESS HEALTH
+
+                    </p>
+
+
+                    <h2>
+
+                        Your Business is Performing Well
+
+                    </h2>
+
+
+                    <p class="health-description">
+
+                        Your business performance has improved compared
+                        to last month.
+
+                    </p>
+
+
+
+                    <!-- Progress Bars -->
+
+                    <div class="health-progress-container">
+
+
+                        <div class="progress-item">
+
+
+                            <div class="progress-title">
+
+                                <span>Profit Margin</span>
+
+                                <span id="health-revenue-value">0%</span>
+
+                            </div>
+
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill revenue"></div>
+
+                            </div>
+
+
+                        </div>
+
+
+
+                        <div class="progress-item">
+
+
+                            <div class="progress-title">
+
+                                <span>Customer Activity</span>
+
+                                <span id="health-customer-value">0%</span>
+
+                            </div>
+
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill customer"></div>
+
+                            </div>
+
+
+                        </div>
+
+
+
+                        <div class="progress-item">
+
+
+                            <div class="progress-title">
+
+                                <span>Sales Performance</span>
+
+                                <span id="health-sales-value">0%</span>
+
+                            </div>
+
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill sales"></div>
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- Health Score -->
+
+                <div class="health-score">
+
+
+                    <div class="score-circle">
+
+                        <span id="health-score-value">0</span>
+
+                        <small>/100</small>
+
+                    </div>
+
+                    <div class="score-info">
+
+                        <h3 id="health-status-title">
+                            Business Health
+                        </h3>
+
+                        <p id="health-status-description">
+                            Calculated from your uploaded business data.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+            <!-- =========================
+     BUSINESS INFORMATION
+========================= -->
+
+            <section class="business-info-section">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="small-text">BUSINESS PROFILE</p>
+                        <h2>Business Information</h2>
+                        <p>Your saved business profile details.</p>
+                    </div>
+                </div>
+
+                <div class="business-info-grid">
+
+                    <div class="business-info-card">
+                        <span>🏢</span>
+                        <div>
+                            <p>Business Type</p>
+                            <strong class="business-type">Business</strong>
+                        </div>
+                    </div>
+
+                    <div class="business-info-card">
+                        <span>📍</span>
+                        <div>
+                            <p>Location</p>
+                            <strong class="business-city">City</strong>
+                        </div>
+                    </div>
+
+                    <div class="business-info-card">
+                        <span>💰</span>
+                        <div>
+                            <p>Currency</p>
+                            <strong class="business-currency">₹</strong>
+                        </div>
+                    </div>
+
+                    <div class="business-info-card">
+                        <span>📅</span>
+                        <div>
+                            <p>Financial Year</p>
+                            <strong class="financial-year">2026-27</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =========================
+                 AI INSIGHTS
+            ========================== -->
+
+            <section class="insights-section">
+
+
+                <div class="section-header">
+
+
+                    <div>
+
+
+                        <p class="small-text">
+
+                            AI INSIGHTS
+
+                        </p>
+
+
+                        <h2>
+
+                            Important Things You Should Know
+
+                        </h2>
+
+
+                        <p class="section-description">
+
+                            AI-powered recommendations based on your business data.
+
+                        </p>
+
+
+                    </div>
+
+
+                    <button class="view-all-btn">
+
+                        View All →
+
+                    </button>
+
+
+                </div>
+
+
+
+                <div class="insights-grid">
+
+
+                    <!-- Insight 1 -->
+
+                    <div class="insight-card">
+
+
+                        <div class="insight-top">
+
+
+                            <div class="insight-icon">
+
+                                📈
+
+                            </div>
+
+
+                            <span class="insight-badge high">
+
+                                High Priority
+
+                            </span>
+
+
+                        </div>
+
+
+                        <h3 id="ai-insight-1-title">
+                            Business Performance
+                        </h3>
+
+                        <p id="ai-insight-1-text">
+                            Analyzing your uploaded business data...
+                        </p>
+
+
+                        <div class="insight-footer">
+
+                            <span>AI Confidence</span>
+
+                            <strong>94%</strong>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Insight 2 -->
+
+                    <div class="insight-card warning">
+
+
+                        <div class="insight-top">
+
+
+                            <div class="insight-icon">
+
+                                ⚠️
+
+                            </div>
+
+
+                            <span class="insight-badge medium">
+
+                                Attention
+
+                            </span>
+
+
+                        </div>
+
+
+                        <h3 id="ai-insight-2-title">
+                            Profit Analysis
+                        </h3>
+
+                        <p id="ai-insight-2-text">
+                            Analyzing your profit performance...
+                        </p>
+
+
+                        <div class="insight-footer">
+
+                            <span>AI Confidence</span>
+
+                            <strong>89%</strong>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Insight 3 -->
+
+                    <div class="insight-card">
+
+
+                        <div class="insight-top">
+
+
+                            <div class="insight-icon">
+
+                                💡
+
+                            </div>
+
+
+                            <span class="insight-badge normal">
+
+                                Opportunity
+
+                            </span>
+
+
+                        </div>
+
+
+                        <h3 id="ai-insight-3-title">
+                            Business Opportunity
+                        </h3>
+
+                        <p id="ai-insight-3-text">
+                            Analyzing your business opportunities...
+                        </p>
+
+
+                        <div class="insight-footer">
+
+                            <span>AI Confidence</span>
+
+                            <strong>91%</strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- =========================
+                 PERFORMANCE
+            ========================== -->
+
+            <section class="performance-section">
+
+
+                <div class="section-header">
+
+
+                    <div>
+
+
+                        <p class="small-text">
+
+                            PERFORMANCE
+
+                        </p>
+
+
+                        <h2>
+
+                            Sales Performance
+
+                        </h2>
+
+
+                        <p class="section-description">
+
+                            Monthly revenue growth overview
+
+                        </p>
+
+
+                    </div>
+
+
+                    <select id="performance-select">
+
+                        <option>Last 6 Months</option>
+
+                        <option>Last Year</option>
+
+                    </select>
+
+
+                </div>
+
+
+
+                <!-- Performance Summary -->
+
+                <div class="performance-summary">
+
+
+                    <div>
+
+                        <p>Total Sales</p>
+
+                        <h3>₹2,45,000</h3>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>Growth</p>
+
+                        <h3 class="positive">
+
+                            +12.5%
+
+                        </h3>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>Best Month</p>
+
+                        <h3>August</h3>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- Chart -->
+
+                <div class="chart-area">
+
+
+                    <div class="y-axis">
+
+                        <span>₹300K</span>
+
+                        <span>₹200K</span>
+
+                        <span>₹100K</span>
+
+                        <span>₹0</span>
+
+                    </div>
+
+
+
+                    <div class="chart-bars">
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹120K</div>
+
+                            <div class="bar" style="height: 40%;"></div>
+
+                            <span>Mar</span>
+
+                        </div>
+
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹180K</div>
+
+                            <div class="bar" style="height: 65%;"></div>
+
+                            <span>Apr</span>
+
+                        </div>
+
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹150K</div>
+
+                            <div class="bar" style="height: 50%;"></div>
+
+                            <span>May</span>
+
+                        </div>
+
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹220K</div>
+
+                            <div class="bar" style="height: 80%;"></div>
+
+                            <span>Jun</span>
+
+                        </div>
+
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹200K</div>
+
+                            <div class="bar" style="height: 70%;"></div>
+
+                            <span>Jul</span>
+
+                        </div>
+
+
+
+                        <div class="chart-column">
+
+                            <div class="bar-value">₹245K</div>
+
+                            <div class="bar" style="height: 95%;"></div>
+
+                            <span>Aug</span>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- Chart Legend -->
+
+                <div class="chart-legend">
+
+
+                    <span class="legend-color"></span>
+
+                    <span>Monthly Revenue</span>
+
+
+                    <span class="legend-growth">
+
+                        ↑ 12.5% growth compared to previous period
+
+                    </span>
+
+
+                </div>
+
+
+            </section>
+
+
+        </main>
+        <!-- =========================
+     DASHBOARD ANALYTICS
+========================= -->
+
+        <section class="dashboard-analytics">
+
+            <div class="section-header">
+
+                <div>
+
+                    <p class="small-text">
+                        ANALYTICS
+                    </p>
+
+                    <h2>
+                        Business Analytics
+                    </h2>
+
+                    <p class="section-description">
+                        Detailed analysis based on your uploaded business data.
+                    </p>
+
+                </div>
+
+                <div class="analytics-period">
+
+                    <select id="analytics-period-select">
+
+                        <option value="6">
+                            Last 6 Months
+                        </option>
+
+                        <option value="12">
+                            Last Year
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+         ANALYTICS SUMMARY
+    ========================= -->
+
+            <div class="analytics-summary">
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon">
+                        💰
+                    </div>
+
+                    <div>
+
+                        <p>Total Revenue</p>
+
+                        <h3 id="analytics-revenue">
+                            ₹0
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon">
+                        💵
+                    </div>
+
+                    <div>
+
+                        <p>Total Profit</p>
+
+                        <h3 id="analytics-profit">
+                            ₹0
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon">
+                        🛒
+                    </div>
+
+                    <div>
+
+                        <p>Total Orders</p>
+
+                        <h3 id="analytics-orders">
+                            0
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="analytics-card">
+
+                    <div class="analytics-icon">
+                        📊
+                    </div>
+
+                    <div>
+
+                        <p>Average Order Value</p>
+
+                        <h3 id="analytics-aov">
+                            ₹0
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+         ANALYTICS DETAILS
+    ========================= -->
+
+            <div class="analytics-grid">
+
+
+                <!-- REVENUE TREND -->
+
+                <div class="analytics-panel">
+
+                    <div class="analytics-panel-header">
+
+                        <div>
+
+                            <h3>
+                                Revenue Trend
+                            </h3>
+
+                            <p>
+                                Monthly revenue performance
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="analytics-chart" id="revenue-trend-chart"></div>
+
+                </div>
+
+
+                <!-- PROFIT TREND -->
+
+                <div class="analytics-panel">
+
+                    <div class="analytics-panel-header">
+
+                        <div>
+
+                            <h3>
+                                Profit Trend
+                            </h3>
+
+                            <p>
+                                Monthly profit performance
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="analytics-chart" id="profit-trend-chart"></div>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- =========================
+         BUSINESS METRICS
+    ========================= -->
+
+            <div class="analytics-metrics">
+
+                <div class="metric-box">
+
+                    <span>
+                        📦 Quantity Sold
+                    </span>
+
+                    <strong id="analytics-quantity">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="metric-box">
+
+                    <span>
+                        📈 Profit Margin
+                    </span>
+
+                    <strong id="analytics-margin">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="metric-box">
+
+                    <span>
+                        🏆 Best Month
+                    </span>
+
+                    <strong id="analytics-best-month">
+                        N/A
+                    </strong>
+
+                </div>
+
+
+                <div class="metric-box">
+
+                    <span>
+                        📅 Active Months
+                    </span>
+
+                    <strong id="analytics-active-months">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="analytics-note" id="analytics-note">
+                Analytics are calculated from your uploaded business data.
+            </div>
+
+        </section>
+
+    </div>
+
+
+
+    <!-- =========================
+         SETTINGS MODAL
+    ========================== -->
+
+    <div class="settings-modal" id="settings-modal">
+
+
+        <div class="settings-box">
+
+
+            <div class="settings-header">
+
+
+                <h2>
+
+                    ⚙️ Settings
+
+                </h2>
+
+
+                <button id="close-settings">
+
+                    ✕
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- Appearance -->
+
+            <div class="settings-option">
+
+
+                <div>
+
+                    <h3>Appearance</h3>
+
+                    <p>Choose your preferred theme</p>
+
+                </div>
+
+
+                <button id="settings-theme-toggle" class="theme-option-btn">
+
+                    🌙 Dark Mode
+
+                </button>
+
+
+            </div>
+
+
+
+            <!-- Notifications -->
+
+            <div class="settings-option">
+
+
+                <div>
+
+                    <h3>Notifications</h3>
+
+                    <p>Receive dashboard notifications</p>
+
+                </div>
+
+
+                <label class="switch">
+
+
+                    <input type="checkbox" id="notification-toggle" checked>
+
+
+                    <span class="slider"></span>
+
+
+                </label>
+
+
+            </div>
+
+
+
+            <!-- Dashboard Color -->
+
+            <div class="settings-option color-option">
+
+
+                <div>
+
+                    <h3>Dashboard Color</h3>
+
+                    <p>Choose an accent color</p>
+
+                </div>
+
+
+
+                <div class="color-buttons">
+
+
+                    <button class="color-btn blue active" data-color="blue" title="Blue"></button>
+
+
+                    <button class="color-btn purple" data-color="purple" title="Purple"></button>
+
+
+                    <button class="color-btn green" data-color="green" title="Green"></button>
+
+
+                    <button class="color-btn orange" data-color="orange" title="Orange"></button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
